@@ -23,7 +23,10 @@ document.addEventListener('DOMContentLoaded', () => {
         'DocFix Studio Creator',
         'FRC Robotics Programmer',
         'AI + Web Developer',
-        'Building Secure Student Tools'
+        'Building Secure Student Tools',
+        'Student Researcher at OU',
+        'Embedded Systems Builder',
+        'Hardware Debugger'
     ];
 
     let phraseIndex = 0;
@@ -59,4 +62,22 @@ document.addEventListener('DOMContentLoaded', () => {
     if (el) {
         type();
     }
+
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('[data-cat]');
+
+    buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const wanted = btn.dataset.filter;
+
+            buttons.forEach((b) => {
+                b.classList.toggle('active', b === btn);
+                b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+            });
+
+            cards.forEach((card) => {
+                card.hidden = !(wanted === 'all' || card.dataset.cat === wanted);
+            });
+        });
+    });
 });

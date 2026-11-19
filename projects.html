@@ -3,7 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects by Sid Pandit: ContextGuard Lite, DocFix Studio, FRC Robot 1832, Bio-Beat-Sync, MediAI, Photo Finance, ScholarOS, and more.">
+    <meta name="description" content="Projects by Sid Pandit: 3D vehicle-detection research, embedded hardware, robotics, and privacy-first AI tools including ContextGuard Lite and DocFix Studio.">
+    <meta name="author" content="Siddharth Pandit">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="canonical" href="https://flashspeedie.github.io/projects.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Siddharth Pandit">
+    <meta property="og:url" content="https://flashspeedie.github.io/projects.html">
+    <meta property="og:title" content="Projects | Sid Pandit">
+    <meta property="og:description" content="Projects by Sid Pandit: 3D vehicle-detection research, embedded hardware, robotics, and privacy-first AI tools including ContextGuard Lite and DocFix Studio.">
+    <meta property="og:image" content="https://flashspeedie.github.io/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Siddharth Pandit, computer engineering student and developer from Oklahoma City">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Projects | Sid Pandit">
+    <meta name="twitter:description" content="Projects by Sid Pandit: 3D vehicle-detection research, embedded hardware, robotics, and privacy-first AI tools including ContextGuard Lite and DocFix Studio.">
+    <meta name="twitter:image" content="https://flashspeedie.github.io/og-image.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
     <title>Projects | Sid Pandit</title>
@@ -24,51 +42,143 @@
     <section class="page">
         <div class="page-title">
             <h1>Projects that show how I <span>build</span>.</h1>
-            <p>These projects cover privacy, AI, education, robotics, documents, finance, and student tools. I like projects that are clear, useful, and easy to understand without needing a long pitch.</p>
+            <p>These projects cover research, hardware, robotics, privacy, AI, documents, and student tools. I like projects that are clear, useful, and easy to understand without needing a long pitch. Where a project was a team effort, I say what my part was.</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="research" aria-pressed="false">Research</button>
+            <button class="filter-btn" data-filter="hardware" aria-pressed="false">Hardware and Embedded</button>
+            <button class="filter-btn" data-filter="robotics" aria-pressed="false">Robotics</button>
+            <button class="filter-btn" data-filter="software" aria-pressed="false">Software and AI</button>
         </div>
 
         <div class="grid">
-            <article class="card">
+            <article class="card" data-cat="research">
+                <i class="fa-solid fa-car-side"></i>
+                <h2>BEVFormer vs. BEVDet</h2>
+                <p class="role">Student researcher · OU Mobility Intelligence Lab</p>
+                <p>A controlled comparison of two camera-based 3D vehicle-detection models on 96,000 frames of driving data, run on OU's supercomputers. A reusable evaluation script cut each run from 3 hours to 18 minutes. The paper is under review at Sensors (MDPI).</p>
+                <p class="result">Result: 3 h to 18 min per evaluation</p>
+                <div class="tag-row"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Research</span></div>
+            </article>
+            <article class="card" data-cat="research">
+                <i class="fa-solid fa-comments"></i>
+                <h2>EurekaBot</h2>
+                <p class="role">Student developer · OU Engineering Pathways</p>
+                <p>An AI advising chatbot for first-year engineers at the University of Oklahoma. I designed the workflow and rebuilt its opening questions around what students needed help explaining. The work led to three papers.</p>
+                <p class="result">Result: 71 of 90 students said it narrowed their major, and repeat advising emails dropped 30%</p>
+                <div class="tag-row"><span class="tag">AI</span><span class="tag">Python</span><span class="tag">JavaScript</span></div>
+            </article>
+            <article class="card" data-cat="hardware">
+                <i class="fa-solid fa-gamepad"></i>
+                <h2>Controller-to-Vehicle Board</h2>
+                <p class="role">Lab student · OU Mobility Intelligence Lab</p>
+                <p>I soldered, wired and debugged the control board that lets a PlayStation controller operate a Nissan Leaf's brakes under supervision in an OU lab. A bug I first blamed on my code turned out to be a bad solder joint.</p>
+                <p class="result">Result: controller command to brakes, one bad joint found</p>
+                <div class="tag-row"><span class="tag">Soldering</span><span class="tag">Debugging</span><span class="tag">Embedded</span></div>
+            </article>
+            <article class="card" data-cat="hardware">
+                <i class="fa-solid fa-hand"></i>
+                <h2>Gesture-Controlled Garage Door</h2>
+                <p class="role">Designer and builder · OU lab</p>
+                <p>A prototype where a hand gesture in front of a camera slides an actuator out of a box I designed. It used a camera, a Raspberry Pi, an ESP32 and the actuator. Testing each link alone showed a loose Pi-to-ESP32 wire was dropping the signal.</p>
+                <div class="tag-row"><span class="tag">Raspberry Pi</span><span class="tag">ESP32</span><span class="tag">Debugging</span></div>
+            </article>
+            <article class="card" data-cat="hardware">
+                <i class="fa-solid fa-pills"></i>
+                <h2>Smart Medication Reminder</h2>
+                <p class="role">Lead engineer · Dec 2025 to Jan 2026</p>
+                <p>A $25 pill-reminder box in a 3D-printed enclosure with light, sound and phone-app alerts, built around an ESP32.</p>
+                <p class="result">Result: 14 seniors used it for 6 weeks and reported 50% fewer missed doses</p>
+                <div class="tag-row"><span class="tag">ESP32</span><span class="tag">3D Printing</span><span class="tag">Firmware</span></div>
+            </article>
+            <article class="card" data-cat="hardware">
+                <i class="fa-solid fa-bell"></i>
+                <h2>Smoke-Alarm Wristband</h2>
+                <p class="role">Embedded firmware lead · Feb 2025</p>
+                <p>A coin-cell wristband for deaf and hard-of-hearing sleepers. A Goertzel filter listens for a smoke alarm's tone and triggers vibration. Built in 24 hours at Hacklahoma with 4 teammates, and I led the firmware.</p>
+                <p class="result">Result: 29 of 30 alarms detected from 4 m, zero false triggers</p>
+                <div class="tag-row"><span class="tag">Embedded</span><span class="tag">Signal Processing</span><span class="tag">Hackathon</span></div>
+            </article>
+            <article class="card" data-cat="hardware">
+                <i class="fa-solid fa-video"></i>
+                <h2>Webcam Heart-Rate and Stress Detector</h2>
+                <p class="role">Team manager · Feb 2026</p>
+                <p>A webcam-based detector built in 24 hours at Hacklahoma. I led 5 teammates to a working prototype and wrote the signal-processing pipeline that turns webcam video into a heart-rate estimate.</p>
+                <p class="result">Result: 7th of 38 teams</p>
+                <div class="tag-row"><span class="tag">Python</span><span class="tag">Signal Processing</span><span class="tag">Hackathon</span></div>
+            </article>
+            <article class="card" data-cat="hardware">
+                <i class="fa-solid fa-person-walking-with-cane"></i>
+                <h2>Obstacle-Detecting Cane</h2>
+                <p class="role">Designer and engineer · Jan to May 2025</p>
+                <p>A TI-84 cane that turns ultrasonic obstacle readings into vibration alerts. I documented a blind spot for overhead obstacles and the risk it poses to the user, which changed how I decide a project is finished.</p>
+                <div class="tag-row"><span class="tag">TI-84</span><span class="tag">Ultrasonic Sensor</span><span class="tag">Assistive Tech</span></div>
+            </article>
+            <article class="card" data-cat="robotics">
+                <i class="fa-solid fa-gears"></i>
+                <h2>Parts Rescue Program</h2>
+                <p class="role">Co-founder · Nov 2024 to present</p>
+                <p>A program that tests used robotics parts for rookie teams. I helped inspect, test and repair surplus motors and sensors, and designed the bench load test. Nearly one third of the healthy-looking motors stalled under load, so every part now gets a second-person re-test before it ships.</p>
+                <p class="result">Result: 200+ parts tested, 7 starter kits shipped to teams in 5 states</p>
+                <div class="tag-row"><span class="tag">Robotics</span><span class="tag">Testing</span><span class="tag">Co-founder</span></div>
+            </article>
+            <article class="card" data-cat="robotics">
+                <i class="fa-solid fa-robot"></i>
+                <h2>FRC Robot 1832</h2>
+                <p class="role">Lead coder · Teams 1832 and 1561</p>
+                <p>Robotics programming focused on robot movement, autonomous and teleop control, sensors, motors, and hardware-software integration. After a late change broke the robot, I added a rollback rule so the last working version is always one command away.</p>
+                <p class="result">Result: code at 4 competitions, 11 of 12 field tests passed on the revised autonomous turn</p>
+                <div class="tag-row"><span class="tag">Java</span><span class="tag">WPILib</span><span class="tag">Robotics</span></div>
+                <p><a href="https://github.com/FlashSpeedie/FRC-Robot-1832">View on GitHub</a></p>
+            </article>
+            <article class="card" data-cat="software">
                 <i class="fa-solid fa-shield-halved"></i>
                 <h2>ContextGuard Lite</h2>
+                <p class="role">Part of SidEra Labs</p>
                 <p>A local-first browser extension that scans and redacts private information before users paste text into AI tools like ChatGPT, Claude, or Gemini.</p>
                 <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Chrome Extension</span><span class="tag">Privacy</span></div>
                 <p><a href="https://github.com/FlashSpeedie/contextguard-lite">View on GitHub</a></p>
             </article>
-
-            <article class="card">
+            <article class="card" data-cat="software">
                 <i class="fa-solid fa-file-lines"></i>
                 <h2>DocFix Studio</h2>
+                <p class="role">Part of SidEra Labs</p>
                 <p>An open-source document cleanup and RAG-prep tool that converts PDFs, DOCX files, images, and text into clean Markdown, JSON, and AI-ready chunks.</p>
                 <div class="tag-row"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Docling</span></div>
                 <p><a href="https://github.com/FlashSpeedie/docfix-studio">View on GitHub</a></p>
             </article>
-
-            <article class="card">
-                <i class="fa-solid fa-robot"></i>
-                <h2>FRC Robot 1832</h2>
-                <p>Robotics programming focused on robot movement, autonomous and teleop control, sensors, motors, and hardware-software integration.</p>
-                <div class="tag-row"><span class="tag">Java</span><span class="tag">WPILib</span><span class="tag">Robotics</span></div>
-                <p><a href="https://github.com/FlashSpeedie/FRC-Robot-1832">View on GitHub</a></p>
+            <article class="card" data-cat="software">
+                <i class="fa-solid fa-layer-group"></i>
+                <h2>SidEra Labs</h2>
+                <p class="role">Founder and lead developer · Aug 2024 to present</p>
+                <p>My umbrella for privacy-first AI tools: a local AI assistant backed by 1,307 automated tests, a privacy filter for text going into AI tools, and a document-to-RAG converter. It earned a prize at DSH Hacks V1.</p>
+                <p class="result">Result: 500+ users in 12 countries</p>
+                <div class="tag-row"><span class="tag">AI</span><span class="tag">Privacy</span><span class="tag">Testing</span></div>
             </article>
-
-            <article class="card">
+            <article class="card" data-cat="software">
+                <i class="fa-solid fa-chart-line"></i>
+                <h2>Parent Function Quiz</h2>
+                <p class="role">Full stack developer · Francis Tuttle</p>
+                <p>A math website that helps students draw, visualize and transform parent functions, including shifting and stretching. Built with plain HTML, CSS and JavaScript.</p>
+                <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+            </article>
+            <article class="card" data-cat="software">
                 <i class="fa-solid fa-heart-pulse"></i>
                 <h2>Bio-Beat-Sync</h2>
                 <p>A bio-signal and rhythm analysis project focused on processing, comparing, and visualizing heartbeat-style data.</p>
                 <div class="tag-row"><span class="tag">Python</span><span class="tag">Data</span><span class="tag">Signals</span></div>
                 <p><a href="https://github.com/FlashSpeedie/Bio-Beat-Sync">View on GitHub</a></p>
             </article>
-
-            <article class="card">
+            <article class="card" data-cat="software">
                 <i class="fa-solid fa-notes-medical"></i>
                 <h2>MediAI</h2>
                 <p>A TypeScript project exploring how software can make medical-style information easier to organize, search, and understand responsibly.</p>
                 <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">AI</span><span class="tag">Web App</span></div>
                 <p><a href="https://github.com/FlashSpeedie/MediAI">View on GitHub</a></p>
             </article>
-
-            <article class="card">
+            <article class="card" data-cat="software">
                 <i class="fa-solid fa-camera-retro"></i>
                 <h2>Photo Finance</h2>
                 <p>A practical finance-focused project connected to photo or receipt-style tracking, built around simple user workflows and useful data.</p>
@@ -84,5 +194,6 @@
             <p class="copyright">&copy; 2026 Siddharth Pandit. All rights reserved.</p>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
