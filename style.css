@@ -123,6 +123,16 @@ span {
     max-width: 72rem;
 }
 
+.home-content p.home-role {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0.4rem 0 0.8rem;
+}
+
+.home-role a {
+    color: var(--accent);
+}
+
 .home-img {
     border-radius: 50%;
 }
