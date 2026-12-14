@@ -260,6 +260,13 @@ span {
     margin-bottom: 1.8rem;
 }
 
+.card .card-logo {
+    width: 5.6rem;
+    height: 5.6rem;
+    border-radius: 1.2rem;
+    margin-bottom: 1.6rem;
+}
+
 .card h2,
 .card h3 {
     font-size: 2.2rem;
